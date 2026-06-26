@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SE_Asm03/SE_Asm03.vcxproj" Id="0867154d-98ec-4af7-a8c0-f340b2192155">
+    <Platform Solution="Debug|x64" Project="Win32" />
+  </Project>
+</Solution>

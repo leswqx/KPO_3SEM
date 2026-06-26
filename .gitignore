@@ -1,0 +1,46 @@
+# --- Visual Studio ---
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# --- Компиляция C++ и Ассемблера ---
+# Игнорируем объектные файлы (результат сборки)
+*.obj
+*.o
+*.out
+
+# Игнорируем исполняемые файлы
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Игнорируем файлы листинга и карты (часто генерируются в Ассемблере)
+*.lst
+*.map
+
+# --- Папки билдов (Visual Studio / CLion) ---
+x64/
+x86/
+Debug/
+Release/
+cmake-build-debug/
+cmake-build-release/
+
+# --- IDE (JetBrains / CLion) ---
+.idea/
+
+# --- Временные файлы ---
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+
+.vs/
+*.ipch
